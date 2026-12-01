@@ -6,8 +6,6 @@
   </picture>
   <p><i>A first-mile legal tool for the tenant with 72 hours, no lawyer, and everything to lose.</i></p>
 
-  <h3>🟢 <a href="https://counter-notice-6sfo3xf0y-mulammagarimanoj-6234s-projects.vercel.app/"><b>Test the Live App Here</b></a> 🟢</h3>
-
   <img src="docs/demo.gif" alt="CounterNotice Demo — a crumpled notice becomes a cited defense letter in 20 seconds" width="100%" style="border-radius: 12px; margin: 20px 0;" />
 
   <p>
